@@ -1,0 +1,14 @@
+USE TiendaDB;
+GO
+SELECT * FROM Empleados;
+SELECT * FROM Clientes;
+SELECT * FROM Pedidos;
+SELECT * FROM Productos;
+SELECT * FROM DetallesPedido;
+SELECT * FROM RegistroDeVentas;
+SELECT * FROM Clientes;
+SELECT * FROM Ventas;
+
+SELECT * 
+FROM INFORMATION_SCHEMA.TABLES
+WHERE TABLE_TYPE = 'BASE TABLE';
